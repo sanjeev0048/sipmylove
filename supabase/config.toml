@@ -1,0 +1,2 @@
+[functions.join-relationship]
+verify_jwt = false

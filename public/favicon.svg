@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="smlGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="55%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#smlGrad)" />
+  <path
+    d="M32 46.5C32 46.5 16 36.2 16 25.2C16 20.1 20 16.5 24.8 16.5C27.9 16.5 30.6 18.1 32 20.6C33.4 18.1 36.1 16.5 39.2 16.5C44 16.5 48 20.1 48 25.2C48 36.2 32 46.5 32 46.5Z"
+    fill="#ffffff"
+  />
+</svg>
