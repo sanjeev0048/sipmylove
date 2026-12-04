@@ -19,8 +19,10 @@ export const reminderService = {
     return data;
   },
 
-  async upsertReminders(userId, { enabled, morning, afternoon, evening }) {
+  async upsertReminders(userId, { enabled, morning, afternoon, evening, timezone }) {
     const client = requireClient();
+    const resolvedTimezone =
+      timezone || Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
     const { data, error } = await client
       .from('reminders')
       .upsert(
@@ -30,7 +32,8 @@ export const reminderService = {
           reminder_time: morning,
           morning_time: morning,
           afternoon_time: afternoon,
-          evening_time: evening
+          evening_time: evening,
+          timezone: resolvedTimezone
         },
         { onConflict: 'user_id' }
       )

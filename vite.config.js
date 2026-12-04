@@ -6,11 +6,15 @@ export default defineConfig({
   build: {
     rollupOptions: {
       output: {
-        manualChunks: {
-          'react-vendor': ['react', 'react-dom'],
-          three: ['three'],
-          recharts: ['recharts'],
-          supabase: ['@supabase/supabase-js'],
+        manualChunks(id) {
+          const normalized = id.replace(/\\/g, '/');
+          if (!normalized.includes('/node_modules/')) return undefined;
+          if (normalized.includes('/node_modules/three/')) return 'three';
+          if (normalized.includes('/node_modules/recharts/') || normalized.includes('/node_modules/d3-')) {
+            return 'recharts';
+          }
+          if (normalized.includes('/node_modules/@supabase/')) return 'supabase';
+          return undefined;
         },
       },
     },

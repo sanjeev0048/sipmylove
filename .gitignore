@@ -13,3 +13,4 @@ dist-ssr/
 .vscode/
 .DS_Store
 Thumbs.db
+supabase/.env.push-secrets

@@ -110,7 +110,8 @@ export const AppProvider = ({ children }) => {
         enabled: data.enabled,
         morning: data.morning_time || '09:00 AM',
         afternoon: data.afternoon_time || '02:00 PM',
-        evening: data.evening_time || '07:00 PM'
+        evening: data.evening_time || '07:00 PM',
+        timezone: data.timezone || Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'
       });
     }
   }, [user?.id]);

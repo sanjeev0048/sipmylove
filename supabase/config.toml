@@ -1,2 +1,5 @@
 [functions.join-relationship]
 verify_jwt = false
+
+[functions.send-water-reminders]
+verify_jwt = false
