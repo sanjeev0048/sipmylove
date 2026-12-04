@@ -117,7 +117,7 @@ const AuthPage = ({ mode }) => {
                   value={fullName}
                   onChange={(e) => setFullName(e.target.value)}
                   placeholder="Your sweet name"
-                  className="w-full px-4 py-3 text-xs border border-rose-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-300"
+                  className="w-full px-4 py-3 text-xs text-gray-900 bg-white max-md:!text-white max-md:!bg-white/10 placeholder:text-gray-400 max-md:placeholder:text-pink-200/60 caret-rose-500 border border-rose-200 max-md:border-pink-300/30 rounded-2xl focus:outline-none focus:ring-2 focus:ring-rose-300"
                 />
               </div>
             </>
